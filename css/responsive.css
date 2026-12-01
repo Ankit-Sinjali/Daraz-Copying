@@ -1,0 +1,54 @@
+@media screen and (max-width:1183px) {
+    body {
+        background-color: red;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        height: 150px;
+        display: flex;
+        justify-content: start;
+        align-items: self-end;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        margin: 3px 3px auto;
+        width: 10px;
+        height: 30px;
+    }
+
+    nav ul li {
+        display: flex;
+        margin: 42px auto auto auto;
+        list-style: none;
+        padding: 0px;
+        font-size: 8px;
+    }
+
+    .search {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+.card h2 {
+    font-size: 18px;
+    font-family: "Noto Sans", sans-serif;
+}
+.photo {
+    width: 60px;
+    height: auto;
+}
+.card-item {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 12px;
+    overflow: hidden;
+}

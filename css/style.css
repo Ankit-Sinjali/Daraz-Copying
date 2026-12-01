@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --main-bg-color: #e6622b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    color: white;
+    background-color: var(--main-bg-color);
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+nav {
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    padding: 0 23px;
+    ;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.search input {
+    border-radius: 5px;
+    padding: 0 10px;
+    ;
+}
+
+.search button {
+    font-family: "Noto Sans", sans-serif;
+}
+
+nav ul {
+    height: 90px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0 18.9px;
+    font-size: 13.9px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: rgb(50, 43, 244);
+    text-decoration: none;
+}
+
+.slider {
+    margin: 7px auto;
+    width: 80vw;
+    overflow: hidden;
+}
+
+.card h2 {
+    font-family: "Noto Sans", sans-serif;
+}
+
+.card-item {
+    width: 12vw;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 12px;
+}
+
+.card {
+    max-width: 83vw;
+    margin: 37px auto;
+}
+.cards {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    /*overflow: hidden
+    justify-content: center;*/
+}
+.contianer {
+    background: #f5f5f5;
+    min-height: calc(100vh - 90px - 12vh);
+}
+
+footer {
+    height: 12vh;
+    background-color: var(--main-bg-color);
+    color: white;
+    font-family: "Noto Sans", sans-serif;
+}

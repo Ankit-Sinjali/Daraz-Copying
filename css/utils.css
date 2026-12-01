@@ -1,0 +1,21 @@
+.flex-all-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.btn:hover{
+    background-color: rgb(223, 223, 239);
+    cursor: pointer;
+}
+.btn {
+    height: 34px;
+border-radius: 5px;
+margin: 0 10px;
+width: 60px;
+}
+.text-centre {
+    text-align: center;
+}
+.my-1 {
+    margin: 8px 0;
+}
